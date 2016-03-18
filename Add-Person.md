@@ -1,0 +1,1 @@
+The addPerson class adds a new patient or person by entering the details of the person with a provided form. On completion, the 'add' button is clicked which adds the patient to the database through a request to the server. If it is successful, the user will receive a notification of 'person added', otherwise 'person not added'. 
