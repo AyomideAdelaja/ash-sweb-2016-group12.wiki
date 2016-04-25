@@ -1,1 +1,0 @@
-This feature works the same as the add person feature that was first implemented. The only difference is, the form/page doesn't have to reload this time around for the form to be submitted. The detail on the form would be transferred to the server side, then added to the database. 
