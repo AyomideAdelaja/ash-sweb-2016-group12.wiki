@@ -1,1 +1,2 @@
 This is done on the Log Visit page and allows the user(nurse) to add details of visits by students. There is a form provided at the top and allows for input of data. As data is added the log table is automatically updated below and records of visits can be checked there. In further iterations, the logging and the viewing of logs would be separated for convenient information organization.
+This section of the application is to interact with the login page to pass through to the database and keep track of the user(nurse) who using the system.
